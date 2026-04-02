@@ -24,10 +24,6 @@ import config from '../config'
 </script>
 
 <style scoped>
-.end-page {
-  /* 背景透明 */
-}
-
 .end-content {
   text-align: center;
   z-index: 2;
@@ -35,44 +31,45 @@ import config from '../config'
 }
 
 .thank-you {
-  font-size: 2.8rem;
-  color: #5BA5C5;
-  margin-bottom: 1.5rem;
-  font-weight: 700;
-  text-shadow: 0 4px 20px rgba(91, 165, 197, 0.3);
+  font-size: 3.2rem;
+  color: #1A4A6A;
+  margin-bottom: 1.6rem;
+  font-weight: bold;
+  text-shadow: 0 3px 15px rgba(26, 74, 106, 0.15);
 }
 
 .end-text {
-  font-size: 1.1rem;
-  line-height: 1.9;
-  color: #6A8A9A;
+  font-size: 1.35rem;
+  line-height: 2.1;
+  color: #2A4A5A;
   margin-bottom: 2rem;
 }
 
 .contact-section {
-  background: rgba(255, 255, 255, 0.95);
-  border-radius: 22px;
-  padding: 2rem 2.5rem;
+  background: rgba(255, 252, 250, 0.45);
+  border-radius: 18px;
+  padding: 1.8rem 2.2rem;
   margin-bottom: 2rem;
-  box-shadow: 0 10px 35px rgba(126, 200, 227, 0.22);
-  border: 1px solid rgba(168, 216, 234, 0.3);
+  box-shadow: 0 4px 18px rgba(126, 200, 227, 0.08);
+  border: 1px solid rgba(200, 220, 235, 0.2);
+  backdrop-filter: blur(12px);
 }
 
 .contact-label {
-  font-size: 0.9rem;
-  color: #8BA5B5;
-  margin-bottom: 0.4rem;
+  font-size: 1rem;
+  color: #5A7A8A;
+  margin-bottom: 0.5rem;
 }
 
 .contact-value {
-  font-size: 1.2rem;
-  color: #4A7A8A;
+  font-size: 1.25rem;
+  color: #1A4A6A;
   font-weight: 600;
 }
 
 .footer {
-  color: #7A9BA5;
-  font-size: 0.95rem;
+  color: #4A6A7A;
+  font-size: 1.1rem;
 }
 
 @keyframes fadeInUp {

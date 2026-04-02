@@ -24,14 +24,10 @@ import config from '../config'
 </script>
 
 <style scoped>
-.welcome-page {
-  /* 背景透明 */
-}
-
 .welcome-content {
   text-align: center;
   z-index: 2;
-  animation: fadeInUp 0.8s ease-out both;
+  animation: fadeInContent 0.8s ease-out both;
 }
 
 .photo-frame {
@@ -40,8 +36,8 @@ import config from '../config'
   border-radius: 50%;
   overflow: hidden;
   margin: 0 auto 2rem;
-  box-shadow: 0 15px 50px rgba(126, 200, 227, 0.4);
-  border: 4px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 35px rgba(126, 200, 227, 0.3);
+  border: 4px solid rgba(255, 255, 255, 0.85);
 }
 
 .main-photo {
@@ -51,38 +47,40 @@ import config from '../config'
 }
 
 .welcome-title {
-  font-size: 2.1rem;
-  color: #5BA5C5;
-  margin-bottom: 1rem;
-  text-shadow: 0 3px 15px rgba(91, 165, 197, 0.25);
-  font-weight: 700;
+  font-size: 2.4rem;
+  color: #1A4A6A;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 2px 12px rgba(26, 74, 106, 0.15);
+  font-weight: bold;
 }
 
 .welcome-text {
-  font-size: 1.1rem;
-  line-height: 1.9;
-  color: #6A8A9A;
+  font-size: 1.3rem;
+  line-height: 2;
+  color: #2A4A5A;
 }
 
 .scroll-hint {
   position: absolute;
-  bottom: 40px;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: #8BB0C0;
-  font-size: 0.85rem;
+  color: #5A7A8A;
+  font-size: 1rem;
   z-index: 2;
-  animation: fadeInUp 0.8s ease-out 0.5s both;
+  animation: fadeInHint 0.8s ease-out 0.5s both;
 }
 
 .arrow {
-  width: 24px;
-  height: 24px;
-  border-right: 2.5px solid #8BB0C0;
-  border-bottom: 2.5px solid #8BB0C0;
+  width: 28px;
+  height: 28px;
+  border-right: 3px solid #5A7A8A;
+  border-bottom: 3px solid #5A7A8A;
   transform: rotate(45deg);
-  margin-top: 12px;
+  margin-top: 16px;
   animation: bounce 2s ease-in-out infinite;
 }
 
@@ -91,14 +89,13 @@ import config from '../config'
   50% { transform: rotate(45deg) translateY(8px); }
 }
 
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+@keyframes fadeInContent {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInHint {
+  from { opacity: 0; transform: translateX(-50%) translateY(30px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
 }
 </style>
