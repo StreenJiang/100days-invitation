@@ -9,14 +9,12 @@
   --color-secondary: #D4E8F2;
   --color-accent: #7EC8E3;
   --color-text: #4A5568;
-  --color-bg: linear-gradient(135deg, #E8F4F8 0%, #D4E8F2 50%, #C5E0ED 100%);
 }
 
 html, body {
   width: 100%;
   height: 100%;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  background: var(--color-bg);
   color: var(--color-text);
   overflow: hidden;
 }
@@ -26,6 +24,173 @@ html, body {
   height: 100%;
 }
 
+/* 连续背景容器 - 贯穿所有页面 */
+.continuous-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #E8F4F8 0%, #D4E8F2 50%, #C8E0ED 100%);
+}
+
+.continuous-bg .bg-layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.continuous-bg .bg-image {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 40%;
+  opacity: 0.12;
+  animation: bgFloat 25s ease-in-out infinite;
+}
+
+.continuous-bg .bg-image:nth-child(1) {
+  top: 5%;
+  right: -5%;
+  animation-delay: 0s;
+}
+
+.continuous-bg .bg-image:nth-child(2) {
+  top: 35%;
+  left: -8%;
+  animation-delay: -5s;
+}
+
+.continuous-bg .bg-image:nth-child(3) {
+  top: 65%;
+  right: -5%;
+  animation-delay: -10s;
+}
+
+.continuous-bg .bg-image:nth-child(4) {
+  top: 95%;
+  left: 5%;
+  animation-delay: -15s;
+}
+
+@keyframes bgFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(3deg); }
+}
+
+/* 装饰圆形层 */
+.continuous-bg .deco-circles {
+  position: absolute;
+  width: 100%;
+  height: 500vh;
+  top: 0;
+  left: 0;
+}
+
+.continuous-bg .deco-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: linear-gradient(180deg, rgba(168, 216, 234, 0.35) 0%, rgba(126, 200, 227, 0.2) 100%);
+}
+
+.continuous-bg .deco-circle.c1 {
+  width: 400px;
+  height: 400px;
+  top: -100px;
+  right: -100px;
+  animation: decoFloat1 15s ease-in-out infinite;
+}
+
+.continuous-bg .deco-circle.c2 {
+  width: 350px;
+  height: 350px;
+  top: 500px;
+  left: -120px;
+  animation: decoFloat2 18s ease-in-out infinite;
+}
+
+.continuous-bg .deco-circle.c3 {
+  width: 300px;
+  height: 300px;
+  top: 1100px;
+  right: -80px;
+  animation: decoFloat1 20s ease-in-out infinite reverse;
+}
+
+.continuous-bg .deco-circle.c4 {
+  width: 280px;
+  height: 280px;
+  top: 1600px;
+  left: -60px;
+  animation: decoFloat2 16s ease-in-out infinite;
+}
+
+.continuous-bg .deco-circle.c5 {
+  width: 320px;
+  height: 320px;
+  top: 2100px;
+  right: -100px;
+  animation: decoFloat1 17s ease-in-out infinite;
+}
+
+@keyframes decoFloat1 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-40px) rotate(8deg); }
+}
+
+@keyframes decoFloat2 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-35px) rotate(-6deg); }
+}
+
+/* 星星和爱心装饰层 */
+.continuous-bg .deco-accents {
+  position: absolute;
+  width: 100%;
+  height: 500vh;
+  top: 0;
+  left: 0;
+}
+
+.continuous-bg .accent {
+  position: absolute;
+  animation: accentFloat 4s ease-in-out infinite;
+}
+
+.continuous-bg .accent.star {
+  color: #7EC8E3;
+  opacity: 0.5;
+  text-shadow: 0 0 15px rgba(126, 200, 227, 0.4);
+}
+
+.continuous-bg .accent.heart {
+  color: #FFB6C1;
+  opacity: 0.4;
+}
+
+.continuous-bg .accent.s1 { top: 15%; left: 20%; font-size: 1.4rem; animation-delay: 0s; }
+.continuous-bg .accent.s2 { top: 28%; right: 18%; font-size: 1.1rem; animation-delay: 0.5s; }
+.continuous-bg .accent.s3 { top: 42%; left: 15%; font-size: 1.2rem; animation-delay: 1s; }
+.continuous-bg .accent.s4 { top: 55%; right: 20%; font-size: 1rem; animation-delay: 1.5s; }
+.continuous-bg .accent.s5 { top: 68%; left: 22%; font-size: 1.3rem; animation-delay: 2s; }
+.continuous-bg .accent.s6 { top: 80%; right: 15%; font-size: 1.1rem; animation-delay: 0.8s; }
+.continuous-bg .accent.s7 { top: 93%; left: 18%; font-size: 1rem; animation-delay: 1.3s; }
+
+.continuous-bg .accent.h1 { top: 22%; right: 12%; font-size: 1.2rem; animation-delay: 0.3s; }
+.continuous-bg .accent.h2 { top: 48%; left: 10%; font-size: 1rem; animation-delay: 1s; }
+.continuous-bg .accent.h3 { top: 62%; right: 18%; font-size: 0.9rem; animation-delay: 1.7s; }
+.continuous-bg .accent.h4 { top: 75%; left: 15%; font-size: 1.1rem; animation-delay: 2.2s; }
+.continuous-bg .accent.h5 { top: 88%; right: 20%; font-size: 0.85rem; animation-delay: 0.6s; }
+
+@keyframes accentFloat {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.15); }
+}
+
+/* 主滚动容器 */
 .app {
   width: 100%;
   height: 100vh;
@@ -41,6 +206,7 @@ html, body {
   display: none;
 }
 
+/* 页面基础样式 */
 .page {
   width: 100%;
   height: 100vh;
@@ -53,18 +219,8 @@ html, body {
   scroll-snap-stop: always;
   position: relative;
   padding: 20px;
-  animation: pageIn 0.8s ease-out both;
-}
-
-@keyframes pageIn {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  /* 确保内容在背景之上 */
+  z-index: 1;
 }
 
 .page-title {
