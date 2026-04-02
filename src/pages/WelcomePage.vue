@@ -50,7 +50,7 @@ import config from '../config'
   font-size: 2.4rem;
   color: #1A4A6A;
   margin-bottom: 1.2rem;
-  text-shadow: 0 2px 12px rgba(26, 74, 106, 0.15);
+  text-shadow: 0 2px 8px rgba(26, 74, 106, 0.2);
   font-weight: bold;
 }
 
@@ -58,6 +58,7 @@ import config from '../config'
   font-size: 1.3rem;
   line-height: 2;
   color: #2A4A5A;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
 }
 
 .scroll-hint {

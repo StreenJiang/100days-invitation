@@ -35,7 +35,7 @@ import config from '../config'
   color: #1A4A6A;
   margin-bottom: 1.6rem;
   font-weight: bold;
-  text-shadow: 0 3px 15px rgba(26, 74, 106, 0.15);
+  text-shadow: 0 2px 8px rgba(26, 74, 106, 0.2);
 }
 
 .end-text {
@@ -43,6 +43,7 @@ import config from '../config'
   line-height: 2.1;
   color: #2A4A5A;
   margin-bottom: 2rem;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
 .contact-section {
@@ -59,17 +60,20 @@ import config from '../config'
   font-size: 1rem;
   color: #5A7A8A;
   margin-bottom: 0.5rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
 }
 
 .contact-value {
   font-size: 1.25rem;
   color: #1A4A6A;
   font-weight: 600;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
 .footer {
   color: #4A6A7A;
   font-size: 1.1rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
 }
 
 @keyframes fadeInUp {

@@ -68,12 +68,14 @@ const openMap = () => {
   color: #1A4A6A;
   font-weight: 600;
   margin-bottom: 0.5rem;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
 .map-address {
   font-size: 1rem;
   color: #3A5A6A;
   line-height: 1.5;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
 }
 
 .map-arrow {
@@ -88,6 +90,7 @@ const openMap = () => {
   z-index: 2;
   font-weight: 600;
   animation: fadeInContent 0.8s ease-out both;
+  text-shadow: 0 2px 6px rgba(26, 74, 106, 0.15);
 }
 
 .scroll-hint {
